@@ -4,6 +4,7 @@
 [![Streamlit](https://img.shields.io/badge/Streamlit-1.28%2B-red)](https://streamlit.io/)
 [![License](https://img.shields.io/badge/License-MIT-green)](LICENSE)
 [![GitHub Stars](https://img.shields.io/github/stars/erikthiart/ai-stock-dashboard)](https://github.com/erikthiart/ai-stock-dashboard)
+[![Try it live](https://repospin.dev/badge.svg)](https://repospin.dev/r/erikthiart/ai-stock-dashboard)
 
 > **A Streamlit dashboard for stock charts, technical indicators and an experimental Random Forest price forecast.**
 
